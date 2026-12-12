@@ -72,7 +72,7 @@ Hãy Việt hóa phần ngôn ngữ game [] 18+ này từ tiếng Anh này sang 
 find . -name "*.html"
 ```  
 ```
-python3 -m http.server 8000
+npx http-server -p 8000 -c-1
 ```  
 
 > [!IMPORTANT] 
