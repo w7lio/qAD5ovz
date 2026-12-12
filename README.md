@@ -71,6 +71,7 @@ Hãy Việt hóa phần ngôn ngữ game [] 18+ này từ tiếng Anh này sang 
 ```
 find . -name "*.html"
 ```  
+Lỗi cache thì đổi port   
 ```
 python3 -m http.server 8000
 ```  
