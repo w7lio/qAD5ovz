@@ -58,10 +58,10 @@ chỉ cần paste file đó bản đã dịch lại web thì nó sẽ xác nhậ
 ### Prompt Dịch
 VENICE or CLAUDE SONNET 5.5 (SLOW)
 ```
-Hãy Việt hóa phần ngôn ngữ game [] 18+ này từ tiếng Anh này sang tiếng Việt cho tôi 
+Hãy Việt hóa phần ngôn ngữ game "" 18+ này từ tiếng Anh này sang tiếng Việt cho tôi 
 1. Giữ nguyên sắc thái, cảm xúc, tính cách và cách xưng hô của nhân vật
 2. Ưu tiên bản dịch mượt mà, dễ hiểu và nhất quán thuật ngữ
-3. lời thoại thật dâm dục như con cặc, lồn, địt
+3. lời thoại thật dâm dục như dương vật, lồn, làm tình
 Đầu ra code block txt
 ```
 
