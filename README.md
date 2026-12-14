@@ -7,19 +7,19 @@
 
 > [!NOTE]
 > **はみはみ堂 (Hamihamido)**
-> - [I Got an Insemination App](https://w7lio.github.io/qAD5ovz/I_Got_an_Insemination_App/index.html)
-> - [A World That Is Not Recognized by Anyone](https://w7lio.github.io/qAD5ovz/A_world_that_is_not_recognized_by_anyone/index.html)
+> - https://w7lio.github.io/qAD5ovz/I_Got_an_Insemination_App/index.html
+> - https://w7lio.github.io/qAD5ovz/A_world_that_is_not_recognized_by_anyone/index.html
 
 > [!NOTE]
 > **Mezzo-Pumpkin**
-> - [The NPC Sex](https://w7lio.github.io/qAD5ovz/TheNpcSech/index.html)
-> - [The NPC Sex 2](https://w7lio.github.io/qAD5ovz/TheNpcSech2/index.html)
+> - https://w7lio.github.io/qAD5ovz/TheNpcSech/index.html
+> - https://w7lio.github.io/qAD5ovz/TheNpcSech2/index.html
 
 > [!NOTE]
 > **Khác**
-> - [Welcome to Seeding City](https://w7lio.github.io/qAD5ovz/welcome-to-seeding-city/index.html)
-> - [Sex, a Maid and a Desert Island](https://w7lio.github.io/qAD5ovz/Sex_a_maid_and_a_Desert_Island/index.html)
-> - [NPC Sex: A World Where You Can Violate Girls Without Resistance](https://w7lio.github.io/qAD5ovz/npc-sex-a-world-where-you-can-violate-girls-without-resistance/index.html)
+> - https://w7lio.github.io/qAD5ovz/welcome-to-seeding-city/index.html
+> - https://w7lio.github.io/qAD5ovz/Sex_a_maid_and_a_Desert_Island/index.html
+> - https://w7lio.github.io/qAD5ovz/npc-sex-a-world-where-you-can-violate-girls-without-resistance/index.html
 
 > [!TIP]
 > ## Tải & giải nén
