@@ -74,7 +74,7 @@ Tách hết phần cần dịch ra, xong tạo ra 1 file chỉ có text cần d�
 chỉ cần paste file đó bản đã dịch lại web thì nó sẽ xác nhập phần cần dịch vào code
 Thẻ id dạng [#1], [#2], [#3]...
 Mấy dòng không có thẻ id thì gộp vào dòng trước nó, nối bằng <nl> để AI dịch không bịa id
-Khi xác nhập vào JSON thì chỗ nối đó thành xuống dòng thật.
+Khi xác nhập lại thì chỗ nối đó thành xuống dòng thật.
 ```
 
 ### 3. Prompt dịch
