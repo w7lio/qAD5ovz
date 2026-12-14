@@ -7,7 +7,7 @@
 
 > [!NOTE]
 > **はみはみ堂 (Hamihamido)**
-> - https://w7lio.github.io/qAD5ovz/I_Got_an_Insemination_App/index.html
+> - https://w7lio.github.io/qAD5ovz/I_Got_an_Insemination_App/
 > - https://w7lio.github.io/qAD5ovz/A_world_that_is_not_recognized_by_anyone/index.html
 
 > [!NOTE]
