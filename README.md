@@ -86,8 +86,8 @@ Model: **Venice** hoặc **Claude Sonnet 5.5 (Slow)**
 ```text
 Hãy Việt hóa phần ngôn ngữ game "" 18+ này từ tiếng Anh sang tiếng Việt cho tôi
 1. Giữ nguyên sắc thái, cảm xúc, tính cách và cách xưng hô của nhân vật
-2. Ưu tiên bản dịch mượt mà, dễ hiểu và nhất quán thuật ngữ
-3. lời thoại thật tự nhiên, ưu tiên dùng dương vật, lồn, làm tình
+2. Bản dịch mượt mà, dễ hiểu và nhất quán thuật ngữ
+3. lời thoại thật tự nhiên, ưu tiên dùng các từ dương vật, lồn, làm tình
 Đầu ra code block txt
 ```
 
