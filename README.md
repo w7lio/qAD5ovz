@@ -128,6 +128,8 @@ python3 -m http.server 8000
 ### Tìm file nặng (> 100 MB)
 
 ```sh
+du -ah --max-depth=1 | sort -rh
+
 find . -type f -size +100M -printf '%s bytes\t%p\n' | sort -nr
 ```
 
