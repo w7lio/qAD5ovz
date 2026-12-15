@@ -1,5 +1,3 @@
-# Game Collection (18+)
-
 > [!IMPORTANT]
 > **iOS:** cần xem ở chế độ máy tính để nghe được âm thanh.
 
@@ -67,6 +65,7 @@ Sau đó hỏi AI: `Cấu Trúc File Này`
 ### 2. Tối ưu token khi dịch
 
 Model: **Claude Sonnet 5.5 (Medium)**
+Hoặc Model: **Venice DeepSeek V4.1 Flash Uncensored**
 
 ```text
 Tạo cho tôi một web có chức năng
