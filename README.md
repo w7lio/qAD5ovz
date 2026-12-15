@@ -70,15 +70,13 @@ Hoặc Model: **Venice DeepSeek V4.1 Flash Uncensored (Agent Chat)**
 
 ```text
 Tạo cho tôi một web có chức năng
-chỉ nạp các file cần Việt Hoá trong file zip tôi vừa gửi 
-Tách hết phần cần dịch ra, xong tạo ra 1 file chỉ có text cần dịch
-Thẻ id dạng [#1], [#2], [#3]...
+- Chỉ nạp các file cần Việt Hoá trong file zip tôi vừa gửi 
+- Tách hết phần cần dịch ra, xong tạo ra duy nhất 1 file có text cần dịch
+- Thẻ id dạng [#1], [#2], [#3]...
 Mấy dòng không có thẻ id thì gộp vào dòng trước nó, nối bằng <nl> để AI dịch không bịa id
 khi xác nhập lại thì chỗ nối đó thành xuống dòng thật.
-Khi tách text, luôn chèn dòng "=== <tên file> ===" mỗi khi sang file mới, lặp lại ở đầu mỗi phần khi chia file
-
-chỉ cần paste file đó bản đã dịch lại web thì nó sẽ xác nhập phần cần dịch vào code 
-
+- Khi tách text, luôn chèn dòng "=== <tên file> ===" mỗi khi sang file mới, lặp lại ở đầu mỗi phần khi chia file
+- chỉ cần paste file đó bản đã dịch lại web thì nó sẽ xác nhập phần cần dịch vào code 
 ```
 
 ### 3. Prompt dịch
