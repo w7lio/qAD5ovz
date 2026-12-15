@@ -65,7 +65,7 @@ Sau đó hỏi AI: `Cấu Trúc File Này`
 ### 2. Tối ưu token khi dịch
 
 Model: **Claude Sonnet 5.5 (Medium)**  
-Hoặc Model: **Venice DeepSeek V4.1 Flash Uncensored**
+Hoặc Model: **Venice DeepSeek V4.1 Flash Uncensored (Agent Chat)**
 
 ```text
 Tạo cho tôi một web có chức năng
