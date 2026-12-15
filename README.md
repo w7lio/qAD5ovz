@@ -60,7 +60,8 @@ grep -rIinF "#" .
 grep -rlaF '#'
 ```
 
-Sau đó hỏi AI: `Cấu Trúc File Này`
+Sau đó hỏi AI: `Cấu Trúc File Này`   
+`Các file cần Việt Hoá`  
 
 ### 2. Tối ưu token khi dịch
 
@@ -74,6 +75,7 @@ chỉ cần paste file đó bản đã dịch lại web thì nó sẽ xác nhậ
 Thẻ id dạng [#1], [#2], [#3]...
 Mấy dòng không có thẻ id thì gộp vào dòng trước nó, nối bằng <nl> để AI dịch không bịa id
 Khi xác nhập lại thì chỗ nối đó thành xuống dòng thật.
+Khi tách text, luôn chèn dòng "=== <tên file> ===" mỗi khi sang file mới, lặp lại ở đầu mỗi phần khi chia file
 ```
 
 ### 3. Prompt dịch
