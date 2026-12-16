@@ -68,7 +68,7 @@ Model: **Claude Sonnet 5.5 (Medium)**
 Hoặc Model: **Venice DeepSeek V4.1 Flash Uncensored (Agent Chat)**
 
 ```text
-Tạo cho tôi một web có chức năng
+Tạo cho tôi một web .html có chức năng
 - Chỉ nạp các file cần Việt Hoá trong file zip tôi vừa gửi 
 - Tách hết phần cần dịch ra, xong tạo ra duy nhất 1 file có text cần dịch
 - Thẻ id dạng [#1], [#2], [#3]...
