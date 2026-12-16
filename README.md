@@ -17,7 +17,6 @@
 > **Khác**
 > - https://w7lio.github.io/qAD5ovz/welcome-to-seeding-city
 > - https://w7lio.github.io/qAD5ovz/Sex_a_maid_and_a_Desert_Island
-> - https://w7lio.github.io/qAD5ovz/npc-sex-a-world-where-you-can-violate-girls-without-resistance
 
 > [!TIP]
 > ## Tải & giải nén
